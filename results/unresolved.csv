@@ -1,0 +1,233 @@
+season,uk_date,home,away,uk_time,match_id,action
+2021/22,2021-09-11,Leicester,Man City,15:00,1008759,missing
+2021/22,2021-09-11,Southampton,West Ham,15:00,1008760,missing
+2021/22,2021-09-12,Leeds,Liverpool,16:30,1008787,missing
+2021/22,2021-09-25,Chelsea,Man City,12:30,1008923,unverified_date
+2021/22,2021-09-25,Leeds,West Ham,15:00,1008926,missing
+2021/22,2021-10-23,Crystal Palace,Newcastle,15:00,1009156,missing
+2021/22,2021-10-23,Brighton,Man City,17:30,1009168,missing
+2021/22,2021-12-02,Man United,Arsenal,20:15,1009871,missing
+2021/22,2021-12-28,Watford,West Ham,15:00,1010316,missing
+2021/22,2021-12-29,Brentford,Man City,20:15,1010329,missing
+2021/22,2022-01-16,Liverpool,Brentford,14:00,1010566,missing
+2021/22,2022-01-16,West Ham,Leeds,14:00,1010567,missing
+2021/22,2022-02-08,Newcastle,Everton,19:45,1010822,missing
+2021/22,2022-02-08,West Ham,Watford,19:45,1010821,missing
+2021/22,2022-02-08,Burnley,Man United,20:00,1010825,missing
+2021/22,2022-02-10,Liverpool,Leicester,19:45,1010838,missing
+2021/22,2022-02-10,Wolves,Arsenal,19:45,1010837,missing
+2021/22,2022-02-12,Man United,Southampton,12:30,1010873,missing
+2021/22,2022-02-15,Man United,Brighton,20:15,1010971,missing
+2021/22,2022-02-19,West Ham,Newcastle,12:30,1011022,missing
+2021/22,2022-02-19,Arsenal,Brentford,15:00,1011033,missing
+2021/22,2022-02-19,Brighton,Burnley,15:00,1011031,missing
+2021/22,2022-02-19,Crystal Palace,Chelsea,15:00,1011032,missing
+2021/22,2022-02-19,Liverpool,Norwich,15:00,1011030,missing
+2021/22,2022-02-19,Southampton,Everton,15:00,1011029,missing
+2021/22,2022-02-19,Man City,Tottenham,17:30,1011044,missing
+2021/22,2022-02-25,Southampton,Norwich,20:00,1011140,missing
+2021/22,2022-02-26,Brentford,Newcastle,15:00,1011175,missing
+2021/22,2022-02-26,Crystal Palace,Burnley,15:00,1011174,missing
+2021/22,2022-02-26,Brighton,Aston Villa,15:30,1011173,missing
+2021/22,2022-03-01,Burnley,Leicester,19:45,1011266,missing
+2021/22,2022-03-05,Leicester,Leeds,12:30,1011331,missing
+2021/22,2022-03-05,Aston Villa,Southampton,15:00,1011346,missing
+2021/22,2022-03-05,Newcastle,Brighton,15:00,1011345,missing
+2021/22,2022-03-05,Norwich,Brentford,15:00,1011344,missing
+2021/22,2022-03-05,Wolves,Crystal Palace,15:00,1011347,missing
+2021/22,2022-03-05,Liverpool,West Ham,17:30,1011360,missing
+2021/22,2022-03-10,Southampton,Newcastle,19:30,1011469,missing
+2021/22,2022-03-10,Wolves,Watford,19:30,1011468,missing
+2021/22,2022-03-16,Brighton,Tottenham,19:30,1011668,missing
+2021/22,2022-03-16,Arsenal,Liverpool,20:15,1011675,missing
+2021/22,2022-03-17,Everton,Newcastle,19:45,1011680,missing
+2021/22,2022-03-18,Wolves,Leeds,20:00,1011706,missing
+2021/22,2022-03-19,Aston Villa,Arsenal,12:30,1011738,missing
+2021/22,2022-03-20,Tottenham,West Ham,16:30,1011786,missing
+2021/22,2022-04-02,Liverpool,Watford,12:30,1012023,missing
+2021/22,2022-04-02,Chelsea,Brentford,15:00,1012027,missing
+2021/22,2022-04-02,Man United,Leicester,17:30,1012033,missing
+2021/22,2022-04-03,Tottenham,Newcastle,16:30,1012058,missing
+2021/22,2022-04-28,Man United,Chelsea,19:45,1012507,missing
+2021/22,2022-05-10,Aston Villa,Liverpool,20:00,1012724,missing
+2021/22,2022-05-17,Southampton,Liverpool,19:45,1012866,missing
+2021/22,2022-05-19,Everton,Crystal Palace,19:45,1012883,missing
+2021/22,2022-05-19,Aston Villa,Burnley,20:00,1012884,missing
+2021/22,2022-05-19,Chelsea,Leicester,20:00,1012885,missing
+2022/23,2022-08-05,Crystal Palace,Arsenal,20:00,1014141,missing
+2022/23,2022-08-13,Aston Villa,Everton,12:30,1014327,missing
+2022/23,2022-08-13,Wolves,Fulham,15:00,1014332,missing
+2022/23,2022-08-30,Crystal Palace,Brentford,19:30,1014727,missing
+2022/23,2022-08-30,Fulham,Brighton,19:30,1014728,missing
+2022/23,2022-08-30,Southampton,Chelsea,19:45,1014729,missing
+2022/23,2022-08-30,Leeds,Everton,20:00,1014731,missing
+2022/23,2022-09-01,Leicester,Man United,20:00,1014743,missing
+2022/23,2022-09-03,Everton,Liverpool,12:30,1014771,missing
+2022/23,2022-09-03,Brentford,Leeds,15:00,1014782,unverified_date
+2022/23,2022-09-03,Chelsea,West Ham,15:00,1014781,missing
+2022/23,2022-09-03,Newcastle,Crystal Palace,15:00,1014780,missing
+2022/23,2022-09-03,Nott'm Forest,Bournemouth,15:00,1014779,missing
+2022/23,2022-09-03,Tottenham,Fulham,15:00,1014778,missing
+2022/23,2022-09-03,Wolves,Southampton,15:00,1014777,missing
+2022/23,2022-09-03,Aston Villa,Man City,17:30,1014787,missing
+2022/23,2022-09-04,Brighton,Leicester,14:00,1014801,missing
+2022/23,2022-09-16,Aston Villa,Southampton,20:00,1015035,missing
+2022/23,2022-09-16,Nott'm Forest,Fulham,20:00,1015034,missing
+2022/23,2022-10-18,Brighton,Nott'm Forest,19:30,1015400,missing
+2022/23,2022-10-18,Crystal Palace,Wolves,20:15,1015403,missing
+2022/23,2022-10-19,Brentford,Chelsea,19:30,1015407,missing
+2022/23,2022-10-19,Liverpool,West Ham,19:30,1015405,missing
+2022/23,2022-10-19,Newcastle,Everton,19:30,1015406,unverified_date
+2022/23,2022-10-19,Man United,Tottenham,20:15,1015408,missing
+2022/23,2023-01-03,Everton,Brighton,19:45,1016928,missing
+2022/23,2023-01-03,Leicester,Fulham,19:45,1016927,missing
+2022/23,2023-01-04,Southampton,Nott'm Forest,19:30,1016938,missing
+2022/23,2023-01-04,Leeds,West Ham,19:45,1016939,missing
+2022/23,2023-01-04,Aston Villa,Wolves,20:00,1016942,missing
+2022/23,2023-01-12,Fulham,Chelsea,20:00,1017130,missing
+2022/23,2023-01-13,Aston Villa,Leeds,20:00,1017180,missing
+2022/23,2023-01-14,Man United,Man City,12:30,1017197,missing
+2022/23,2023-01-14,Brighton,Liverpool,15:00,1017203,missing
+2022/23,2023-01-14,Everton,Southampton,15:00,1017202,missing
+2022/23,2023-01-14,Nott'm Forest,Leicester,15:00,1017201,missing
+2022/23,2023-01-14,Wolves,West Ham,15:00,1017200,missing
+2022/23,2023-01-18,Crystal Palace,Man United,20:00,1017296,missing
+2022/23,2023-02-03,Chelsea,Fulham,20:00,1017423,missing
+2022/23,2023-02-04,Everton,Arsenal,12:30,1017440,missing
+2022/23,2023-02-04,Aston Villa,Leicester,15:00,1017447,missing
+2022/23,2023-02-04,Brentford,Southampton,15:00,1017446,missing
+2022/23,2023-02-04,Man United,Crystal Palace,15:00,1017448,missing
+2022/23,2023-02-04,Wolves,Liverpool,15:00,1017445,missing
+2022/23,2023-02-04,Newcastle,West Ham,17:30,1017456,missing
+2022/23,2023-02-08,Man United,Leeds,20:00,1017538,missing
+2022/23,2023-02-15,Arsenal,Man City,19:30,1017697,unverified_date
+2022/23,2023-02-18,Aston Villa,Arsenal,12:30,1017756,missing
+2022/23,2023-02-18,Brentford,Crystal Palace,15:00,1017764,missing
+2022/23,2023-02-18,Brighton,Fulham,15:00,1017763,missing
+2022/23,2023-02-18,Chelsea,Southampton,15:00,1017762,missing
+2022/23,2023-02-18,Everton,Leeds,15:00,1017761,missing
+2022/23,2023-02-18,Nott'm Forest,Man City,15:00,1017760,missing
+2022/23,2023-02-18,Wolves,Bournemouth,15:00,1017759,missing
+2022/23,2023-02-18,Newcastle,Liverpool,17:30,1017776,missing
+2022/23,2023-02-19,Man United,Leicester,14:00,1017799,missing
+2022/23,2023-02-19,Tottenham,West Ham,16:30,1017805,missing
+2022/23,2023-02-24,Fulham,Wolves,20:00,1017870,missing
+2022/23,2023-02-25,Everton,Aston Villa,15:00,1017904,missing
+2022/23,2023-02-25,Leeds,Southampton,15:00,1017903,missing
+2022/23,2023-02-25,Leicester,Arsenal,15:00,1017902,missing
+2022/23,2023-02-25,West Ham,Nott'm Forest,15:00,1017901,missing
+2022/23,2023-02-25,Bournemouth,Man City,17:30,1017916,missing
+2022/23,2023-02-25,Crystal Palace,Liverpool,19:45,1017925,missing
+2022/23,2023-03-01,Arsenal,Everton,19:45,1018003,missing
+2022/23,2023-03-01,Liverpool,Wolves,20:00,1018006,missing
+2022/23,2023-03-11,Bournemouth,Liverpool,12:30,1018244,missing
+2022/23,2023-03-11,Everton,Brentford,15:00,1018251,missing
+2022/23,2023-03-11,Leeds,Brighton,15:00,1018250,missing
+2022/23,2023-03-11,Leicester,Chelsea,15:00,1018249,missing
+2022/23,2023-03-11,Tottenham,Nott'm Forest,15:00,1018248,missing
+2022/23,2023-03-11,Crystal Palace,Man City,17:30,1018256,missing
+2022/23,2023-03-12,Fulham,Arsenal,14:00,1018287,missing
+2022/23,2023-03-12,Man United,Southampton,14:00,1018288,missing
+2022/23,2023-03-12,West Ham,Aston Villa,14:00,1018286,missing
+2022/23,2023-03-12,Newcastle,Wolves,16:30,1018291,missing
+2022/23,2023-03-15,Brighton,Crystal Palace,19:30,1018336,missing
+2022/23,2023-03-15,Southampton,Brentford,19:30,1018337,missing
+2022/23,2023-03-17,Nott'm Forest,Newcastle,20:00,1018387,missing
+2022/23,2023-03-18,Aston Villa,Bournemouth,15:00,1018414,missing
+2022/23,2023-03-18,Brentford,Leicester,15:00,1018413,missing
+2022/23,2023-03-18,Southampton,Tottenham,15:00,1018412,missing
+2022/23,2023-03-18,Wolves,Leeds,15:00,1018411,missing
+2022/23,2023-03-18,Chelsea,Everton,17:30,1018419,missing
+2022/23,2023-04-08,Man United,Everton,12:30,1018859,missing
+2022/23,2023-04-08,Leicester,Bournemouth,15:00,1018864,missing
+2022/23,2023-04-08,Tottenham,Brighton,15:00,1018863,missing
+2022/23,2023-04-08,Wolves,Chelsea,15:00,1018862,missing
+2022/23,2023-04-08,Southampton,Man City,17:30,1018866,missing
+2022/23,2023-04-09,Leeds,Crystal Palace,14:00,1018897,missing
+2022/23,2023-04-09,Liverpool,Arsenal,16:30,1018902,missing
+2022/23,2023-04-15,Aston Villa,Newcastle,12:30,1018975,missing
+2022/23,2023-04-15,Chelsea,Brighton,15:00,1018981,missing
+2022/23,2023-04-15,Everton,Fulham,15:00,1018980,missing
+2022/23,2023-04-15,Tottenham,Bournemouth,15:00,1018979,missing
+2022/23,2023-04-15,Man City,Leicester,17:30,1018989,missing
+2022/23,2023-04-16,West Ham,Arsenal,14:00,1019010,missing
+2022/23,2023-04-16,Nott'm Forest,Man United,16:30,1019017,missing
+2022/23,2023-04-21,Arsenal,Southampton,20:00,1019091,missing
+2022/23,2023-04-22,Fulham,Leeds,12:30,1019096,missing
+2022/23,2023-04-22,Crystal Palace,Everton,15:00,1019100,missing
+2022/23,2023-04-22,Leicester,Wolves,15:00,1019099,missing
+2022/23,2023-04-22,Liverpool,Nott'm Forest,15:00,1019098,missing
+2022/23,2023-04-29,Crystal Palace,West Ham,12:30,1019224,missing
+2022/23,2023-04-29,Brighton,Wolves,15:00,1019225,missing
+2022/23,2023-04-30,Fulham,Man City,14:00,1019259,missing
+2022/23,2023-04-30,Man United,Aston Villa,14:00,1019258,missing
+2022/23,2023-04-30,Liverpool,Tottenham,16:30,1019271,missing
+2022/23,2023-05-03,Liverpool,Fulham,20:00,1019306,missing
+2022/23,2023-05-03,Man City,West Ham,20:00,1019305,missing
+2022/23,2023-05-04,Brighton,Man United,20:00,1019313,missing
+2022/23,2023-05-18,Newcastle,Brighton,19:30,1019521,missing
+2022/23,2023-05-24,Brighton,Man City,20:00,1019600,missing
+2022/23,2023-05-25,Man United,Chelsea,20:00,1019605,missing
+2023/24,2023-08-11,Burnley,Man City,20:00,1020469,missing
+2023/24,2023-08-12,Arsenal,Nott'm Forest,12:30,1020478,missing
+2023/24,2023-08-12,Brighton,Luton,15:00,1020517,missing
+2023/24,2023-08-12,Newcastle,Aston Villa,17:30,1020486,missing
+2023/24,2023-08-19,Liverpool,Bournemouth,15:00,1020555,missing
+2023/24,2023-08-19,Wolves,Brighton,15:00,1020556,missing
+2023/24,2023-08-19,Tottenham,Man United,17:30,1020560,missing
+2023/24,2023-08-19,Man City,Newcastle,20:00,1020568,missing
+2023/24,2023-08-20,Aston Villa,Everton,14:00,1020578,missing
+2023/24,2023-08-20,West Ham,Chelsea,16:30,1020583,missing
+2023/24,2023-08-26,Everton,Wolves,15:00,1020657,missing
+2023/24,2023-08-26,Brighton,West Ham,17:30,1020662,missing
+2023/24,2023-09-02,Sheffield United,Everton,12:30,1020787,missing
+2023/24,2023-09-02,Burnley,Tottenham,15:00,1020789,missing
+2023/24,2023-09-02,Chelsea,Nott'm Forest,15:00,1020790,unverified_date
+2023/24,2023-09-02,Man City,Fulham,15:00,1020788,missing
+2023/24,2023-09-02,Brighton,Newcastle,17:30,1020797,unverified_date
+2023/24,2023-12-07,Everton,Newcastle,19:30,1022220,missing
+2023/24,2023-12-07,Tottenham,West Ham,20:15,1022223,missing
+2023/24,2023-12-21,Crystal Palace,Brighton,20:00,1022502,missing
+2023/24,2023-12-26,Newcastle,Nott'm Forest,12:30,1022607,missing
+2023/24,2023-12-26,Bournemouth,Fulham,15:00,1022610,missing
+2023/24,2023-12-26,Sheffield United,Luton,15:00,1022611,missing
+2023/24,2023-12-26,Burnley,Liverpool,17:30,1022617,missing
+2023/24,2023-12-26,Man United,Aston Villa,20:00,1022619,missing
+2023/24,2024-01-12,Burnley,Luton,19:45,1022947,missing
+2023/24,2024-01-30,Nott'm Forest,Arsenal,19:30,1023386,missing
+2023/24,2024-01-30,Fulham,Everton,19:45,1023388,missing
+2023/24,2024-01-30,Luton,Brighton,19:45,1023387,missing
+2023/24,2024-01-30,Crystal Palace,Sheffield United,20:00,1023389,missing
+2023/24,2024-01-30,Aston Villa,Newcastle,20:15,1023390,missing
+2023/24,2024-01-31,Man City,Burnley,19:30,1023394,missing
+2023/24,2024-01-31,Tottenham,Brentford,19:30,1023393,missing
+2023/24,2024-01-31,Liverpool,Chelsea,20:15,1023398,missing
+2023/24,2024-02-03,Everton,Tottenham,12:30,1023462,missing
+2023/24,2024-02-03,Brighton,Crystal Palace,15:00,1023473,missing
+2023/24,2024-02-03,Burnley,Fulham,15:00,1023472,missing
+2023/24,2024-02-03,Newcastle,Luton,15:00,1023471,missing
+2023/24,2024-02-03,Sheffield United,Aston Villa,17:30,1023482,missing
+2023/24,2024-02-20,Man City,Brentford,19:30,1023612,missing
+2023/24,2024-02-21,Liverpool,Luton,19:30,1023620,missing
+2023/24,2024-05-02,Chelsea,Tottenham,19:30,1025076,missing
+2023/24,2024-05-14,Tottenham,Man City,20:00,1025304,missing
+2023/24,2024-05-15,Brighton,Chelsea,19:45,1025315,missing
+2023/24,2024-05-15,Man United,Newcastle,20:00,1025316,missing
+2024/25,2024-12-03,Ipswich,Crystal Palace,19:30,1028402,missing
+2024/25,2024-12-03,Leicester,West Ham,20:15,1028405,missing
+2024/25,2025-02-12,Everton,Liverpool,19:30,1029853,missing
+2024/25,2025-02-19,Aston Villa,Liverpool,19:30,1029947,missing
+2024/25,2025-04-16,Newcastle,Crystal Palace,19:30,2031220,missing
+2024/25,2025-04-22,Man City,Aston Villa,20:00,2031326,missing
+2024/25,2025-04-23,Arsenal,Crystal Palace,20:00,2031331,missing
+2024/25,2025-05-01,Nott'm Forest,Brentford,19:30,2031470,missing
+2024/25,2025-05-03,Aston Villa,Fulham,12:30,2031514,missing
+2024/25,2025-05-03,Everton,Ipswich,15:00,2031527,missing
+2024/25,2025-05-03,Arsenal,Bournemouth,17:30,2031535,missing
+2024/25,2025-05-20,Crystal Palace,Wolves,20:00,2031849,missing
+2024/25,2025-05-20,Man City,Bournemouth,20:00,2031850,missing
+2025/26,2026-04-22,Bournemouth,Leeds,20:00,2039261,missing
+2025/26,2026-04-22,Burnley,Man City,20:00,2039260,missing
+2025/26,2026-05-13,Man City,Crystal Palace,20:00,2039705,missing
+2025/26,2026-05-19,Bournemouth,Man City,19:30,2039843,missing
+2025/26,2026-05-19,Chelsea,Tottenham,20:15,2039844,missing

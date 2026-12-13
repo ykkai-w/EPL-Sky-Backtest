@@ -1,0 +1,38 @@
+season,uk_date,home,away,pred_home,pred_away,pred_source,pred_url,pred_time
+2021/22,2021-10-16,Brentford,Chelsea,1,1,Sky Sports,https://www.skysports.com/football/news/11095/12432855/brentford-vs-chelsea-premier-league-preview-team-news-stats-prediction-tv-channel-kick-off-time,2021-10-13T15:23:00+00:00
+2022/23,2022-12-30,Liverpool,Leicester,2,2,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-30,West Ham,Brentford,1,2,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Bournemouth,Crystal Palace,2,2,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Brighton,Arsenal,0,1,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Fulham,Southampton,0,0,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Man City,Everton,3,0,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Newcastle,Leeds,2,0,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2022-12-31,Wolves,Man United,1,1,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2023-01-01,Nott'm Forest,Chelsea,0,1,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2023-01-01,Tottenham,Aston Villa,1,2,All Football,https://m-api.allfootballapp.com/article/2992302,2022-12-29T22:10:04
+2022/23,2023-01-02,Brentford,Liverpool,1,3,Dongqiudi,https://m.dongqiudi.com/article/3202609.html,2023-01-02T15:35:00+08:00
+2022/23,2023-01-03,Arsenal,Newcastle,2,0,Dongqiudi,https://m.dongqiudi.com/article/3202609.html,2023-01-02T15:35:00+08:00
+2022/23,2023-01-03,Man United,Bournemouth,4,1,Dongqiudi,https://m.dongqiudi.com/article/3202609.html,2023-01-02T15:35:00+08:00
+2022/23,2023-01-04,Crystal Palace,Tottenham,2,1,Dongqiudi,https://m.dongqiudi.com/article/3202609.html,2023-01-02T15:35:00+08:00
+2022/23,2023-05-20,Bournemouth,Man United,1,2,All Football,https://m-api.allfootballapp.com/article/3100015,2023-05-19T14:46:03
+2022/23,2023-05-20,Liverpool,Aston Villa,1,0,All Football,https://m-api.allfootballapp.com/article/3100015,2023-05-19T14:46:03
+2024/25,2025-05-04,Chelsea,Liverpool,1,2,Sky Sports,https://www.skysports.com/football/news/13359825/premier-league-predictions-odds-and-best-bets-liverpool-to-show-chelsea-why-theyre-champions,2025-05-03T17:30:00+00:00
+2025/26,2025-09-20,Brighton,Tottenham,0,1,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,Burnley,Nott'm Forest,1,0,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,Fulham,Brentford,1,2,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,Liverpool,Everton,2,0,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,Man United,Chelsea,2,2,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,West Ham,Crystal Palace,1,3,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-20,Wolves,Leeds,1,2,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-21,Arsenal,Man City,2,1,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-21,Bournemouth,Newcastle,2,1,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-09-21,Sunderland,Aston Villa,2,1,Dongqiudi,https://m.dongqiudi.com/article/5385558.html,2025-09-20T09:12:00+08:00
+2025/26,2025-11-08,Tottenham,Man United,2,2,Zhibo8,https://news.zhibo8.com/zuqiu/2025-11-07/690d8c7419c27native.htm,2025-11-07T14:08:47+08:00
+2025/26,2025-12-20,Bournemouth,Burnley,2,2,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-20,Leeds,Crystal Palace,3,1,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-20,Man City,West Ham,3,1,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-20,Newcastle,Chelsea,1,1,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-20,Tottenham,Liverpool,0,2,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-20,Wolves,Brentford,1,2,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-21,Aston Villa,Man United,3,2,Zhibo8,https://news.zhibo8.com/zuqiu/2025-12-19/6944b39820d19native.htm,2025-12-19T10:10:33+08:00
+2025/26,2025-12-26,Man United,Newcastle,1,2,Cobra Magazine,https://cobramagazine.com/premier-league-predictions-and-best-bets-newcastle-to-storm-old-trafford-and-beat-manchester-united-football-news/,2025-12-26T17:57:32+00:00

@@ -4,6 +4,16 @@ How Much Can You Make Following Sky Sports’ Weekly Premier League Predictions 
 
 ![斯坦福桥球场看台与赛场插画](figures/stamford-bridge.png)
 
+## 展示视频
+
+Demo Video
+
+[![点击观看展示视频](video/poster.jpg)](video/epl_backtest.mp4)
+
+点击上图观看 1 分 54 秒的展示视频，用动画依次讲清一个预测比分怎么拆成四种买法、样本怎么筛选、五年账本结果、亏损来源，以及死忠球迷买主队赢的回测。
+
+Click the image above to watch the 1-minute-54-second demo video. It animates how one predicted scoreline maps to four bets, how the sample was filtered, the five-season results, where the losses come from, and the loyal-fan backtest.
+
 买足彩的人常有两个念头。一个是跟着英国权威体育媒体的赛前预测买，看看专业分析师能不能帮自己跑赢体彩赔率；另一个是什么分析、赔率都不看，认准自己支持的主队场场买它赢，单纯赌个情绪（本文作者自己）。
 
 Football bettors often have two impulses. One is to follow pre-match predictions from an authoritative British sports outlet to see whether a professional analyst can beat lottery odds; the other is to ignore every preview and price, back one’s own club to win every single week, and bet purely on emotion (the author included).

@@ -50,12 +50,12 @@ Each rightward step in the chart marks a goal, with Chelsea in blue and Manchest
 
 Under China Sports Lottery rules, a `3-1` scoreline prediction maps directly onto four separate single-match markets. With a flat 100 CNY budget per fixture split into 25 CNY per market, a `3-1` forecast on a match where Sporttery set a `-1` home handicap implies Home Win in standard 1X2, Handicap Home Win (`-1`), Exact Score `3-1`, and `4` Total Goals. Because the match ended `4-3`, Chelsea won by a single goal, settling the `-1` handicap market as a Handicap Draw, Exact Score as “Home Win Other” (`4-3` is not listed individually on Sporttery’s 31-option board), and Total Goals as `7+`.
 
-| 体彩玩法（Market） | 按 3 比 1 买入（Pick） | 4 比 3 实际开奖（Result） | 单项投入（Stake, CNY） | 截止赔率（Odds） | 返还金额（Payout, CNY） |
+| 体彩玩法（Market） | 按 3 比 1 买入（Pick） | 4 比 3 实际开奖（Result） | 单项投入（Stake, CNY） | 所选选项赔率（Odds of Pick） | 返还金额（Payout, CNY） |
 |---|---|---|---:|---:|---:|
 | 普通胜平负（1X2） | 主胜（Home） | 主胜（Home） | 25 | 1.76 | 44.00 |
-| 让球胜平负（Handicap -1） | 让胜（H-Win） | 让平（H-Draw） | 25 | 2.82 | 0.00 |
-| 精确比分（Correct Score） | 3 比 1（3-1） | 胜其他（Home Other） | 25 | 11.00 | 0.00 |
-| 总进球数（Total Goals） | 4 球（4 Goals） | 7 球及以上（7+） | 25 | 4.30 | 0.00 |
+| 让球胜平负（Handicap -1） | 让胜（H-Win） | 让平（H-Draw） | 25 | 3.18 | 0.00 |
+| 精确比分（Correct Score） | 3 比 1（3-1） | 胜其他（Home Other） | 25 | 12.00 | 0.00 |
+| 总进球数（Total Goals） | 4 球（4 Goals） | 7 球及以上（7+） | 25 | 3.80 | 0.00 |
 
 四种买法只命中了普通胜平负的主胜，25 元乘以 1.76 倍赔率返还 44 元，单场净亏 56 元。这五年里曼联五次做客斯坦福桥踢联赛，照天空体育赛前比分折算场场亏钱，五场累计净亏 335 元。
 
@@ -125,9 +125,9 @@ Manchester United’s 4-2 win over Sheffield United swept all four markets, with
 
 [![2023/24 赛季完整曲线与剔除前三场高赔命中后的盈亏对比](figures/web/05_three_matches.png)](figures/05_three_matches.pdf)
 
-图中蓝线是 2023/24 赛季全部 266 场的累计盈亏，橙线是剔除上述三场比赛后的走势，两条线直到四月下旬才被两场 `4 比 2` 拉开。
+图中蓝线是 2023/24 赛季全部 266 场的累计盈亏，橙线是剔除上述三场比赛后的走势。9 月那场 0 比 0 先让两条线分开，四月下旬和五月初的两场 `4 比 2` 又把差距拉大。
 
-The blue curve tracks all 266 matches in 2023/24, while the orange curve removes the stake and payout of those three fixtures; the two paths diverge sharply only in late April when the pair of `4-2` scorelines land.
+The blue curve tracks all 266 matches in 2023/24, while the orange curve removes the stake and payout of those three fixtures. The September 0-0 first separates the two paths, and the two `4-2` results in late April and early May widen the gap.
 
 ## 亏钱是因为天空体育预测不准，还是体彩抽水太高？现实去店里买为什么往往亏得更多？
 
@@ -161,13 +161,13 @@ Splitting the 1,239 standard 1X2 bets into five equal quintiles ordered by the s
 
 [![五档赔率区间内的实际命中率、市场真实胜率与体彩保本所需命中率](figures/web/10_calibration.png)](figures/10_calibration.pdf)
 
-图中蓝点是琼斯的实际命中率，黑色短竖线是扣除抽水后的市场真实胜率，橙点是在体彩保本所需的最低命中率。从 1.09 至 1.45 倍的低赔热门档，一直到 3.62 至 12.00 倍的高赔冷门档，蓝点全程紧贴黑色短线（五档实测命中率依次为 69.8%、48.6%、40.3%、28.0% 和 19.8%，扣除抽水后的市场真实胜率依次为 69.1%、53.4%、37.7%、27.1% 和 19.8%），但每一档都压在橙点左侧。分析师对胜负概率的判断跟市场真实定价大体一致，亏掉的钱主要就是体彩每场抽走的那部分比例。
+图中蓝点是琼斯的实际命中率，黑色短竖线是扣除抽水后的市场真实胜率，橙点是在体彩保本所需的最低命中率。从 1.09 至 1.45 倍的低赔热门档，一直到 3.62 至 12.00 倍的高赔冷门档，蓝点和黑色短线大体重合（五档实测命中率依次为 69.8%、48.6%、40.3%、28.0% 和 19.8%，扣除抽水后的市场真实胜率依次为 69.1%、53.4%、37.7%、27.1% 和 19.8%），但每一档都压在橙点左侧。分析师对胜负概率的判断跟市场真实定价大体一致，亏掉的钱主要就是体彩每场抽走的那部分比例。
 
-Blue dots mark Jones’s realized hit rates, short black vertical ticks mark normalized vig-free market win probabilities, and orange dots mark the break-even hit rates required on Sporttery’s prices. From the shortest-priced favorites (1.09 to 1.45) to longshots (3.62 to 12.00), his realized hit rates (69.8%, 48.6%, 40.3%, 28.0%, and 19.8%) track vig-free market probabilities closely (69.1%, 53.4%, 37.7%, 27.1%, and 19.8%) while falling consistently short of the orange break-even thresholds. The analyst’s directional assessments are well aligned with market probabilities; the losses correspond directly to the lottery’s take-out.
+Blue dots mark Jones’s realized hit rates, short black vertical ticks mark normalized vig-free market win probabilities, and orange dots mark the break-even hit rates required on Sporttery’s prices. From the shortest-priced favorites (1.09 to 1.45) to longshots (3.62 to 12.00), his realized hit rates (69.8%, 48.6%, 40.3%, 28.0%, and 19.8%) broadly track vig-free market probabilities (69.1%, 53.4%, 37.7%, 27.1%, and 19.8%) while falling consistently short of the orange break-even thresholds. The analyst’s directional assessments are well aligned with market probabilities; the losses correspond directly to the lottery’s take-out.
 
-上述 -13.96% 仍是假设每场都能单场购买的理论平注损耗，线下体彩店的真实购彩亏损往往比这一数字更大。中国体彩绝大多数英超场次的普通胜平负并不开放“单关”（通常仅精确比分和总进球支持单关），买胜平负必须至少挑两场比赛绑成“2串1”过关。单场约 88% 的理论返奖率两场相乘后，串关返奖率直接跌到 77% 上下，三场串关只剩约 68%，每一关抽水按乘法叠加上升。现实购彩者又常去串三四场搏高倍，或追买抽水达 36% 的冷门比分，长期实际资金损耗显著高于单场平注回测。
+上述 -13.96% 仍是假设每场都能单场购买的理论平注损耗，线下体彩店的真实购彩亏损往往比这一数字更大。体彩没开“单关”的玩法不能单场买，必须至少挑两场比赛绑成“2串1”过关。历史接口只有一个整场的单关标记，1,306 场里有 417 场标为可单关，这个标记不区分具体玩法，所以本文没有逐项还原当时每种玩法能否单买。单场约 88% 的理论返奖率两场相乘后，串关返奖率直接跌到 77% 上下，三场串关只剩约 68%，每一关抽水按乘法叠加上升。现实购彩者又常去串三四场搏高倍，或追买抽水达 36% 的冷门比分，长期实际资金损耗显著高于单场平注回测。
 
-Even this -13.96% figure reflects a theoretical single-match flat-stake simulation; actual retail bettors at offline lottery shops face steeper losses. China Sports Lottery restricts single-match (*danguan*) wagering on standard 1X2 for most Premier League fixtures, requiring at least a two-leg parlay (*2-chuan-1*). Multiplying two ~88%-payout legs drops the effective theoretical payout ratio to roughly 77%, and a three-leg parlay drops it to roughly 68%, compounding the margin multiplicatively. Because retail bettors frequently string together three- or four-leg accumulators or chase Correct Score longshots carrying a 36% overround, realized retail losses run substantially deeper than single-match flat-stake estimates.
+Even this -13.96% figure reflects a theoretical single-match flat-stake simulation; actual retail bettors at offline lottery shops face steeper losses. Markets not open for single-match (*danguan*) betting must be combined into at least a two-leg parlay (*2-chuan-1*). The historical feed carries only a match-level single-bet flag, set on 417 of the 1,306 fixtures and not broken down by market, so the backtest does not reconstruct per-market eligibility. Multiplying two ~88%-payout legs drops the effective theoretical payout ratio to roughly 77%, and a three-leg parlay drops it to roughly 68%, compounding the margin multiplicatively. Because retail bettors frequently string together three- or four-leg accumulators or chase Correct Score longshots carrying a 36% overround, realized retail losses run substantially deeper than single-match flat-stake estimates.
 
 ## 不看专家预测，死忠球迷场场买自己的主队赢能赚钱吗？如果正好买的是该赛季的英超冠军，会赚得最多吗？
 
